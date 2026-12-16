@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readapt"
+version = "0.1.0"
+description = "Regularized reference adaptation for decontamination of imaging-based spatial transcriptomics (ReAdapt)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[tool.setuptools]
+py-modules = ["radapt"]
